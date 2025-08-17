@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joke of the Day</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <div class="container">
+  <h2>Today's Joke</h2>
+  <% if (locals.setup && locals.delivery) { %>
+<div class="result"><%= setup %></div>
+  <div class="result"><%= delivery %></div>
+    <% } else { %>
+<div class="result">no joke</div>
+  <div class="result">retry again</div>
+     <% } %>
+
+  <a class="btn" href="/">Get Another</a>
+</div>
+</body>
+</html>
+
+
